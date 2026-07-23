@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweet Scoops</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<h1 class="logo">
+✨ SWEET SCOOPS ✨
+</h1>
+
+<p class="tagline">
+Taste Happiness in Every Scoop 🍦
+</p>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Ice Creams</a>
+<a href="#">Offers</a>
+<a href="#">Gallery</a>
+<a href="#">Contact</a>
+
+</nav>
+
+<div class="search">
+
+<input type="text" id="searchBox" placeholder="Search Ice Cream">
+
+<button onclick="searchIceCream()">
+Search
+</button>
+
+</div>
+
+</header>
+
+<section class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="">
+<h2>Chocolate Cone</h2>
+<p>₹120</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=500" alt="">
+<h2>Strawberry Ice Cream</h2>
+<p>₹150</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500" alt="">
+<h2>Mango Delight</h2>
+<p>₹140</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=500" alt="">
+<h2>Vanilla Scoop</h2>
+<p>₹100</p>
+<button>Add to Cart</button>
+</div>
+
+</section>
+
+<section class="form">
+
+<h2>Customer Details</h2>
+
+<input type="text" placeholder="Customer Name">
+
+<input type="tel" placeholder="Mobile Number">
+
+<select>
+
+<option>Select Ice Cream</option>
+<option>Chocolate Cone</option>
+<option>Vanilla Scoop</option>
+<option>Mango Delight</option>
+<option>Strawberry</option>
+
+</select>
+
+<input type="number" placeholder="Quantity">
+
+<button onclick="submitOrder()">
+Place Order
+</button>
+
+</section>
+
+<footer>
+
+Made with ❤️ Sweet Scoops
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
